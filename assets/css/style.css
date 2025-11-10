@@ -1,0 +1,191 @@
+/* Tema Rosa e Branco - Lojinha da Mile */
+:root {
+    --rosa-principal: #ff69b4;
+    --rosa-claro: #ffb6c1;
+    --rosa-escuro: #db7093;
+    --branco: #ffffff;
+    --cinza-claro: #f8f9fa;
+    --texto-escuro: #333333;
+}
+
+body {
+    background-color: var(--branco);
+    color: var(--texto-escuro);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Header e Logo */
+.navbar-custom {
+    background: linear-gradient(135deg, var(--rosa-principal), var(--rosa-escuro));
+    box-shadow: 0 2px 10px rgba(255, 105, 180, 0.3);
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo-icon {
+    font-size: 2rem;
+    color: var(--branco);
+}
+
+.logo-text {
+    color: var(--branco);
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin: 0;
+}
+
+/* Botões */
+.btn-primary {
+    background-color: var(--rosa-principal);
+    border-color: var(--rosa-principal);
+    color: var(--branco);
+}
+
+.btn-primary:hover {
+    background-color: var(--rosa-escuro);
+    border-color: var(--rosa-escuro);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(255, 105, 180, 0.3);
+}
+
+.btn-success {
+    background-color: var(--rosa-escuro);
+    border-color: var(--rosa-escuro);
+}
+
+.btn-success:hover {
+    background-color: var(--rosa-principal);
+    border-color: var(--rosa-principal);
+}
+
+.btn-warning {
+    background-color: var(--rosa-claro);
+    border-color: var(--rosa-claro);
+    color: var(--texto-escuro);
+}
+
+.btn-warning:hover {
+    background-color: var(--rosa-principal);
+    border-color: var(--rosa-principal);
+    color: var(--branco);
+}
+
+/* Cards e Tabelas */
+.card-custom {
+    border: 2px solid var(--rosa-claro);
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(255, 182, 193, 0.2);
+    transition: transform 0.3s ease;
+}
+
+.card-custom:hover {
+    transform: translateY(-5px);
+}
+
+.table-custom {
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(255, 182, 193, 0.1);
+}
+
+.table-custom thead {
+    background: linear-gradient(135deg, var(--rosa-principal), var(--rosa-escuro));
+    color: var(--branco);
+}
+
+.table-custom tbody tr:hover {
+    background-color: var(--rosa-claro);
+    transition: background-color 0.3s ease;
+}
+
+/* Formulários */
+.form-control:focus {
+    border-color: var(--rosa-principal);
+    box-shadow: 0 0 0 0.2rem rgba(255, 105, 180, 0.25);
+}
+
+.form-label {
+    color: var(--rosa-escuro);
+    font-weight: 600;
+}
+
+/* Alertas */
+.alert-success {
+    background-color: var(--rosa-claro);
+    border-color: var(--rosa-principal);
+    color: var(--rosa-escuro);
+}
+
+.alert-danger {
+    background-color: #ffe6e6;
+    border-color: #ffcccc;
+    color: #cc0000;
+}
+
+/* Ícones */
+.icon-ebook {
+    color: var(--rosa-principal);
+    margin-right: 8px;
+}
+
+.icon-action {
+    margin-right: 5px;
+}
+
+/* Header com gradiente */
+.main-header {
+    background: linear-gradient(135deg, var(--rosa-principal), var(--rosa-escuro));
+    color: var(--branco);
+    padding: 2rem 0;
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.main-header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.main-header .subtitle {
+    font-size: 1.2rem;
+    opacity: 0.9;
+}
+
+/* Footer */
+.footer-custom {
+    background: linear-gradient(135deg, var(--rosa-principal), var(--rosa-escuro));
+    color: var(--branco);
+    padding: 2rem 0;
+    margin-top: 3rem;
+    text-align: center;
+}
+
+/* Badges */
+.badge-ebook {
+    background-color: var(--rosa-claro);
+    color: var(--rosa-escuro);
+    font-weight: normal;
+}
+
+/* Animações */
+@keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+}
+
+.floating-icon {
+    animation: float 3s ease-in-out infinite;
+}
+
+/* Container principal */
+.container-custom {
+    background-color: var(--branco);
+    border-radius: 15px;
+    padding: 2rem;
+    box-shadow: 0 5px 25px rgba(255, 182, 193, 0.1);
+    margin-bottom: 2rem;
+}
